@@ -1,0 +1,11 @@
+SKILLKWIZ - SAMPLE CANDIDATE ASSESSMENT REPORT
+
+This is a demonstration report supplied for the SkillKwiz website assessment.
+
+Candidate: Sample Candidate
+Assessment: Skills Evaluation
+Skills: C#, Java, SQL, Python
+Overall percentile: 85
+Status: Sample / Dummy Data
+
+This file contains illustrative data only and is not an official assessment result.
